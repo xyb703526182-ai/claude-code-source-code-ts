@@ -1,0 +1,6 @@
+.git
+.runtime
+.container-home
+scripts
+node_modules
+anthropic-ai-claude-code-*.tgz

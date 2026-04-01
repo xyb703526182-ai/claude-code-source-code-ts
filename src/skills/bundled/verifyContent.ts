@@ -1,13 +1,12 @@
-// Content for the verify bundled skill.
-// Each .md file is inlined as a string at build time via Bun's text loader.
+// Source snapshot placeholder: bundled markdown assets are not included.
 
-import cliMd from './verify/examples/cli.md'
-import serverMd from './verify/examples/server.md'
-import skillMd from './verify/SKILL.md'
+export const SKILL_MD = `# verify
 
-export const SKILL_MD: string = skillMd
+Verify a code change does what it should by running the app.
+`
 
 export const SKILL_FILES: Record<string, string> = {
-  'examples/cli.md': cliMd,
-  'examples/server.md': serverMd,
+  'examples/cli.md': '# CLI Example\n\nUnavailable in this source snapshot.\n',
+  'examples/server.md':
+    '# Server Example\n\nUnavailable in this source snapshot.\n',
 }

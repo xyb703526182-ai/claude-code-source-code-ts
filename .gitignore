@@ -1,0 +1,5 @@
+node_modules/
+.runtime/
+.container-home/
+anthropic-ai-claude-code-*.tgz
+.DS_Store
